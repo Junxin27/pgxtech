@@ -1,0 +1,10 @@
+{
+  "name": "pgxtech-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs && node check.mjs",
+    "check:live": "node build.mjs && node check.mjs --live"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "email": "admin@pgx.com.my",
+  "effectiveDate": "30 December 2026",
+  "platformName": "PGX Tech",
+  "liveDomain": null,
+  "wordingChanges": [
+    {
+      "section": "10.6.2",
+      "from": "Use [actual in-app deletion navigation] or visit the designated account deletion route at [approved live URL]. ",
+      "to": ""
+    }
+  ]
+}

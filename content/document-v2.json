@@ -1,0 +1,634 @@
+{
+ "1.1": {
+  "section": "Homepage",
+  "title": "Hero headline",
+  "text": [
+   "Technology That Enables Trust"
+  ]
+ },
+ "1.2": {
+  "section": "Homepage",
+  "title": "Tagline",
+  "text": [
+   "Enabling wealth preservation through accountability, transparency and trust."
+  ]
+ },
+ "1.3": {
+  "section": "Homepage",
+  "title": "Introductory copy",
+  "text": [
+   "PGX Tech develops, integrates and operates digital systems for precious metals reserve management, vault management, and trading and sales. By connecting asset records, operational controls and commercial transactions, our technology supports responsible wealth preservation, strengthens accountability and builds trust across the precious metals ecosystem."
+  ]
+ },
+ "2.1": {
+  "section": "About Us",
+  "title": "Company overview",
+  "text": [
+   "PGX Tech Sdn. Bhd. is a Malaysian technology company and systems operator specialising in the development, integration, management and operation of digital solutions for the precious metals industry."
+  ]
+ },
+ "2.2": {
+  "section": "About Us",
+  "title": "Business focus",
+  "text": [
+   "Our business focus spans the management of precious metals reserves and inventories, digital vault management, and systems supporting the trade, sale and distribution of precious metals. We provide the technology infrastructure that connects these functions and supports the operational requirements of industry participants."
+  ]
+ },
+ "2.3": {
+  "section": "About Us",
+  "title": "Value proposition",
+  "text": [
+   "By integrating reserve, vault and transaction information, PGX Tech supports the responsible stewardship of precious metals as part of long-term wealth preservation strategies. Our systems are designed to strengthen asset visibility, traceability, accountability and transaction integrity, enabling stakeholders to make informed decisions based on reliable records."
+  ]
+ },
+ "3.1": {
+  "section": "Vision and Mission",
+  "title": "Vision",
+  "text": [
+   "To be a trusted systems operator and technology enabler for the precious metals ecosystem, supporting wealth preservation through transparency, accountability and responsible asset stewardship."
+  ]
+ },
+ "3.2": {
+  "section": "Vision and Mission",
+  "title": "Mission",
+  "text": [
+   "Develop innovative, reliable and scalable digital solutions for precious metals reserve management, vault management, trading and sales.",
+   "Enable businesses to reach wider markets through digital transformation.",
+   "Strengthen accountability, asset visibility, security, transparency and traceability to build stakeholder trust.",
+   "Support responsible and Shariah-aligned business models.",
+   "Foster sustainable growth through strategic partnerships.",
+   "Support responsible wealth preservation through reliable systems for the management and stewardship of precious metals."
+  ]
+ },
+ "4.1": {
+  "section": "Our Core Capabilities",
+  "title": "Digital Platform Development",
+  "text": [
+   "Development, integration and operation of scalable web-based and mobile systems that connect precious metals reserve management, vault operations, commercial transactions and related business processes."
+  ]
+ },
+ "4.2": {
+  "section": "Our Core Capabilities",
+  "title": "Precious Metals Technology",
+  "text": [
+   "Integrated technology solutions designed to support the precious metals lifecycle, from reserve and inventory administration to storage records, trading, sales and fulfilment."
+  ]
+ },
+ "4.3": {
+  "section": "Our Core Capabilities",
+  "title": "Precious Metals Reserve Management",
+  "text": [
+   "Systems for administering and monitoring physical precious metals reserves, including inventory records, weight and purity information, asset allocation, movements, stock balances and reconciliation. These systems support reserve visibility, reporting and operational oversight."
+  ]
+ },
+ "4.4": {
+  "section": "Our Core Capabilities",
+  "title": "Vault Management Systems",
+  "text": [
+   "Digital systems supporting vault operators and custody partners in managing the receipt, storage, movement, allocation and release of precious metals, with inventory visibility, controlled access workflows, reconciliation and audit records. Physical custody remains subject to the relevant vault and custody arrangements."
+  ]
+ },
+ "4.5": {
+  "section": "Our Core Capabilities",
+  "title": "Trading and Sales Systems",
+  "text": [
+   "Systems supporting the commercial lifecycle of precious metals, including product listings, price and quotation management, purchase and sale orders, payment integration, transaction records, settlement reconciliation and fulfilment coordination. Transactions are carried out through designated platforms and authorised commercial arrangements."
+  ]
+ },
+ "4.6": {
+  "section": "Our Core Capabilities",
+  "title": "Digital Commerce and Payment Integration",
+  "text": [
+   "Technology infrastructure supporting digital commerce, integration with authorised payment service providers, payment records and transaction reconciliation."
+  ]
+ },
+ "4.7": {
+  "section": "Our Core Capabilities",
+  "title": "Asset and Transaction Traceability",
+  "text": [
+   "Digital systems supporting asset identification, movement and allocation records, transaction histories, reconciliation and audit trails, enhancing accountability and information transparency."
+  ]
+ },
+ "4.8": {
+  "section": "Our Core Capabilities",
+  "title": "Shariah-Aligned Technology Solutions",
+  "text": [
+   "Development of digital infrastructure and workflows supporting approved Shariah-based precious metals trading, sales and asset management models."
+  ]
+ },
+ "4.9": {
+  "section": "Our Core Capabilities",
+  "title": "Platform Management and Operations",
+  "text": [
+   "Technology deployment, system monitoring, maintenance, cybersecurity, operational support and continuous enhancement of integrated precious metals management platforms."
+  ]
+ },
+ "5.0": {
+  "section": "Our Strategy and Approach",
+  "title": "Introduction",
+  "text": [
+   "PGX Tech’s strategy is built around three complementary pillars: wealth preservation, accountability and trust. These guide the design and operation of our systems and are supported by our commitment to innovation, integrity, collaboration and sustainability."
+  ]
+ },
+ "5.1": {
+  "section": "Our Strategy and Approach",
+  "title": "Wealth Preservation",
+  "text": [
+   "Enabling the responsible management of precious metals as tangible assets through integrated reserve, vault and transaction systems. We support long-term stewardship by improving visibility of holdings, asset records and operational processes, without guaranteeing asset values or investment outcomes."
+  ]
+ },
+ "5.2": {
+  "section": "Our Strategy and Approach",
+  "title": "Accountability",
+  "text": [
+   "Strengthening accountability throughout the precious metals lifecycle through traceable asset records, inventory reconciliation, documented transactions, audit trails and clearly defined operational responsibilities. Our approach supports informed oversight by asset owners, vault operators and commercial partners."
+  ]
+ },
+ "5.3": {
+  "section": "Our Strategy and Approach",
+  "title": "Trust",
+  "text": [
+   "Building confidence among stakeholders through reliable systems, transparent information, responsible governance and secure transaction workflows. Trust is sustained through verifiable records, consistent operating practices and clear responsibilities across the ecosystem."
+  ]
+ },
+ "5.4": {
+  "section": "Our Strategy and Approach",
+  "title": "Innovation",
+  "text": [
+   "Applying technology to address business needs and create new commercial opportunities."
+  ]
+ },
+ "5.5": {
+  "section": "Our Strategy and Approach",
+  "title": "Integrity",
+  "text": [
+   "Embedding transparency, ethical conduct and responsible governance into our technology solutions."
+  ]
+ },
+ "5.6": {
+  "section": "Our Strategy and Approach",
+  "title": "Collaboration",
+  "text": [
+   "Building enduring relationships with industry stakeholders and strategic partners."
+  ]
+ },
+ "5.7": {
+  "section": "Our Strategy and Approach",
+  "title": "Sustainability",
+  "text": [
+   "Developing scalable solutions that support long-term business growth and value creation."
+  ]
+ },
+ "6.1": {
+  "section": "Strategic Partnerships",
+  "title": "Partnership approach",
+  "text": [
+   "PGX Tech believes that meaningful digital transformation is achieved through collaboration.",
+   "We seek to collaborate with precious metals industry participants, reserve owners, vault and custody service providers, technology providers, financial institutions and other strategic stakeholders to develop integrated digital solutions that complement existing business ecosystems and create new opportunities for growth."
+  ]
+ },
+ "7.1": {
+  "section": "Contact Us",
+  "title": "Corporate details",
+  "text": [
+   "PGX Tech Sdn. Bhd.",
+   "Company Registration No. 202301001404 (1495323-D)",
+   "Level 3, Block C, The Five @ KPD",
+   "Kompleks Pejabat Damansara",
+   "49, Jalan Dungun, Bukit Damansara",
+   "50490 Kuala Lumpur",
+   "Malaysia",
+   "Email: admin@pgx.com.my"
+  ]
+ },
+ "8.1": {
+  "section": "Website Disclaimer",
+  "title": "Informational purpose and scope",
+  "text": [
+   "This website is intended solely to provide corporate and general information about PGX Tech Sdn. Bhd., its business activities and technology capabilities.",
+   "Nothing contained on this website constitutes an offer to purchase or sell any product, a solicitation of investment, or the provision of financial or investment advice.",
+   "PGX Tech’s role as systems operator does not, by itself, imply ownership of precious metals reserves, physical custody or the provision of trading services as principal. Such responsibilities are determined by the relevant commercial and custody arrangements.",
+   "References to wealth preservation describe an objective supported by the technology and do not constitute a guarantee of asset value, capital protection or investment returns."
+  ]
+ },
+ "9.1": {
+  "section": "Website Navigation",
+  "title": "Main navigation",
+  "text": [
+   "Home, About Us, Our Capabilities, Partnerships and Contact."
+  ]
+ },
+ "9.2": {
+  "section": "Website Navigation",
+  "title": "Footer policy links",
+  "text": [
+   "Privacy Policy; Terms and Conditions; Terms of Use; Service Level Agreement (SLA); Refund & Cancellation Policy; Account Deletion Policy."
+  ]
+ },
+ "9.3": {
+  "section": "Website Navigation",
+  "title": "Scope of policy references (developer note)",
+  "text": [
+   "The six footer policy links lead to the standalone information pages set out in Section 10. Privacy Policy, Terms and Conditions and Terms of Use apply to the corporate website as stated. References to accounts, trading, refunds and service levels apply only to separately designated PGX Tech platforms and applications, where relevant and approved. Do not add transactional or customer account functionality to the corporate website."
+  ]
+ },
+ "9.4": {
+  "section": "Website Navigation",
+  "title": "Copyright notice",
+  "text": [
+   "© 2026 PGX Tech Sdn. Bhd. All rights reserved."
+  ]
+ },
+ "10.1": {
+  "section": "Website Policies",
+  "title": "Privacy Policy",
+  "text": [
+   "/privacy-policy"
+  ]
+ },
+ "10.2": {
+  "section": "Website Policies",
+  "title": "Terms and Conditions",
+  "text": [
+   "/terms-and-conditions"
+  ]
+ },
+ "10.3": {
+  "section": "Website Policies",
+  "title": "Terms of Use",
+  "text": [
+   "/terms-of-use"
+  ]
+ },
+ "10.4": {
+  "section": "Website Policies",
+  "title": "Service Level Agreement (SLA)",
+  "text": [
+   "/service-level-agreement"
+  ]
+ },
+ "10.5": {
+  "section": "Website Policies",
+  "title": "Refund & Cancellation Policy",
+  "text": [
+   "/refund-cancellation-policy"
+  ]
+ },
+ "10.6": {
+  "section": "Website Policies",
+  "title": "Account Deletion Policy",
+  "text": [
+   "/account-deletion"
+  ]
+ },
+ "10.1.1": {
+  "section": "Privacy Policy",
+  "title": "Scope and identity",
+  "text": [
+   "PGX Tech Sdn. Bhd. (“PGX Tech”, “we”, “us”) respects your privacy. This policy explains how we process personal data through our corporate website and designated digital platforms in accordance with the Personal Data Protection Act 2010 (Act 709), as amended, and other applicable requirements. Effective date: [date]."
+  ]
+ },
+ "10.1.2": {
+  "section": "Privacy Policy",
+  "title": "Data roles",
+  "text": [
+   "PGX Tech acts as data controller where it determines processing for its own activities. Where it operates systems for a reserve owner, vault operator or seller, it may process data on that party’s instructions. The relevant platform will identify the responsible controller and any applicable partner notice. Each party remains accountable for its own statutory duties."
+  ]
+ },
+ "10.1.3": {
+  "section": "Privacy Policy",
+  "title": "Collection and sources",
+  "text": [
+   "For website visitors: enquiry details, contact information, correspondence, device and browser information, IP addresses and security logs, where collected. For designated platforms: account and identity verification information, contact and delivery details, orders, payment references, holdings, allocation, vault movements, transaction and support records, where required. Information may come from you, authorised representatives, relevant partners, verification and payment providers or other lawful sources. Sensitive data is processed only where lawful and necessary, with express consent where required."
+  ]
+ },
+ "10.1.4": {
+  "section": "Privacy Policy",
+  "title": "Purposes and choices",
+  "text": [
+   "We process information to respond to enquiries, deliver and secure services, verify users where applicable, facilitate authorised transactions, maintain traceable records, reconcile balances, resolve complaints, prevent fraud and fulfil legal duties. Processing relies on consent where required or another permitted basis. Required information must be supplied to complete the relevant enquiry or service; optional data may be withheld. Marketing choices may be changed without affecting essential services."
+  ]
+ },
+ "10.1.5": {
+  "section": "Privacy Policy",
+  "title": "Disclosures",
+  "text": [
+   "Where necessary and lawful, information may be disclosed to the relevant principal seller, asset owner, custodian, payment and banking providers, identity verification providers, IT and hosting providers, delivery partners, professional advisers and competent authorities. Access is limited to relevant purposes and appropriate safeguards are required."
+  ]
+ },
+ "10.1.6": {
+  "section": "Privacy Policy",
+  "title": "Cookies and tracking",
+  "text": [
+   "We may use essential technologies for website functionality and security. Where analytics or optional marketing technologies are deployed, we will explain their purposes and provide applicable choices. You may manage preferences through available controls or browser settings; disabling necessary cookies may affect functionality."
+  ]
+ },
+ "10.1.7": {
+  "section": "Privacy Policy",
+  "title": "Security and transfers",
+  "text": [
+   "We apply proportionate technical and organisational safeguards to protect personal data, including controlled access and secure administration. No system is entirely risk-free. Transfers outside Malaysia, where necessary, will comply with applicable requirements. We will investigate suspected breaches and make required notifications."
+  ]
+ },
+ "10.1.8": {
+  "section": "Privacy Policy",
+  "title": "Retention",
+  "text": [
+   "We retain data only for necessary purposes and applicable obligations, including account administration, ownership and custody records, transaction reconciliation, accounting, fraud prevention and dispute resolution. Data no longer needed will be securely deleted or irreversibly anonymised; restricted backups expire according to documented schedules, subject to lawful retention."
+  ]
+ },
+ "10.1.9": {
+  "section": "Privacy Policy",
+  "title": "Your rights",
+  "text": [
+   "Subject to applicable law, you may request access or correction, withdraw consent, prevent direct marketing, request data portability in applicable circumstances and exercise other recognised rights. You may request deletion of unnecessary data. We may verify your identity and will respond within applicable statutory periods. Requests relating to partner-controlled data will be referred to the responsible controller with appropriate assistance. You may also complain to the Personal Data Protection Commissioner."
+  ]
+ },
+ "10.1.10": {
+  "section": "Privacy Policy",
+  "title": "Children, updates and contact",
+  "text": [
+   "Account-based services are intended for eligible users with legal capacity, subject to approved product requirements. Report inappropriate collection of a minor’s information. We will communicate material privacy changes and obtain consent where required. Privacy enquiries: [privacy email/telephone]; [DPO contact, if applicable]. Postal address: PGX Tech Sdn. Bhd., Level 3, Block C, The Five @ KPD, Kompleks Pejabat Damansara, 49, Jalan Dungun, Bukit Damansara, 50490 Kuala Lumpur, Malaysia."
+  ]
+ },
+ "10.2.1": {
+  "section": "Terms and Conditions",
+  "title": "Application",
+  "text": [
+   "These Terms and Conditions govern the corporate website operated by PGX Tech Sdn. Bhd. (Company Registration No. 202301001404 / 1495323-D). Effective date: [date]. Read these terms with the Privacy Policy and Terms of Use. The website provides information only and is not an offer, a transaction, an account-registration portal or financial or investment advice. By accessing this website, you acknowledge these Terms and Conditions. Nothing here constitutes a solicitation to invest or legal or other professional advice."
+  ]
+ },
+ "10.2.2": {
+  "section": "Terms and Conditions",
+  "title": "Role of PGX Tech",
+  "text": [
+   "PGX Tech develops, integrates and operates systems supporting precious metals reserve management, vault management, trading and sales. Its role as a systems operator does not in itself establish it as owner, custodian, principal seller, deposit-taking institution or investment provider. Responsibilities for precious metals, funds, title, custody, pricing, fulfilment and redemption are determined by the actual contracts and disclosed arrangements."
+  ]
+ },
+ "10.2.3": {
+  "section": "Terms and Conditions",
+  "title": "Separate platforms and contracts",
+  "text": [
+   "Where designated transaction services are offered, their product and commercial terms identify the contracting parties, eligibility, fees and responsibilities before commitment. Where PGX Tech is appointed as disclosed agent, it acts within that appointment and remains responsible for its own technology and agency obligations. An example is an authorised Wakalah model in which the identified principal seller contracts directly with customers; the relevant platform must expressly disclose the seller. Nothing on the corporate website creates a commercial agreement or varies an existing written agreement."
+  ]
+ },
+ "10.2.4": {
+  "section": "Terms and Conditions",
+  "title": "Accounts and price information",
+  "text": [
+   "Where applicable, users must have legal capacity, submit accurate information and complete required verification. The disclosed seller determines prices, quote validity, product specifications, taxes, spreads and applicable fees. Users must be able to review and correct order details before confirmation. Public website information is not a binding quotation."
+  ]
+ },
+ "10.2.5": {
+  "section": "Terms and Conditions",
+  "title": "Transactions and records",
+  "text": [
+   "Where authorised, digital systems facilitate order records, payment verification, allocation, reconciliation and transaction confirmations. Pending orders or payment acknowledgements alone do not establish a completed sale. For approved Shariah-based gold transactions, completion depends on verified payment and effective ownership and possession in accordance with the approved workflow. Exceptions are investigated and resolved under applicable law and agreed arrangements."
+  ]
+ },
+ "10.2.6": {
+  "section": "Terms and Conditions",
+  "title": "Ownership and custody",
+  "text": [
+   "Digital records support the verification and administration of precious metals holdings. Legal title, allocation, storage, delivery and redemption rights are governed by the applicable seller and custody arrangements. A displayed balance alone is not a substitute for legally effective ownership or custody evidence. Any buy-back is a separate transaction on its disclosed terms."
+  ]
+ },
+ "10.2.7": {
+  "section": "Terms and Conditions",
+  "title": "Risk and compliance",
+  "text": [
+   "The market value of precious metals may rise or fall. Wealth preservation is a strategic objective supported by technology, not a guarantee of capital protection, asset value or return. Applicable fraud, identity, legal and Shariah controls may require services or transactions to be paused while exceptions are resolved; legitimate funds and asset rights remain protected under applicable arrangements and law."
+  ]
+ },
+ "10.2.8": {
+  "section": "Terms and Conditions",
+  "title": "Accuracy and third parties",
+  "text": [
+   "We endeavour to maintain accurate information and reliable services, but public content may be revised or unavailable from time to time. External sites and independent providers may have their own terms. PGX Tech remains responsible for its own obligations, and users should verify material information before making commercial decisions. Providing an external link does not in itself imply endorsement or guarantee of the independent third-party content."
+  ]
+ },
+ "10.2.9": {
+  "section": "Terms and Conditions",
+  "title": "Liability and statutory rights",
+  "text": [
+   "To the extent permitted by law, PGX Tech is not responsible for losses arising solely from ordinary market fluctuations, reliance on general information as professional advice or independent events it did not cause and could not reasonably control. Nothing excludes liability that cannot lawfully be excluded, limits mandatory consumer remedies, or extinguishes legitimate money, ownership, delivery, refund or redemption rights."
+  ]
+ },
+ "10.2.10": {
+  "section": "Terms and Conditions",
+  "title": "Changes and disputes",
+  "text": [
+   "Updates will be prospective and notified where appropriate; accrued rights and completed transactions will not be retrospectively impaired except as lawfully permitted. Malaysian law governs these terms. Enquiries and complaints may be sent to [support email]. Nothing prevents access to competent courts, applicable statutory tribunals or other lawful remedies. The revised version and effective date will be published on the website."
+  ]
+ },
+ "10.3.1": {
+  "section": "Terms of Use",
+  "title": "Scope and permitted use",
+  "text": [
+   "These Terms of Use govern access to the public website and, where applicable, designated PGX Tech platforms. Effective date: [date]. You may access public content for lawful informational purposes and use authorised account features for their intended personal or business purposes. Commercial representatives must have appropriate authority."
+  ]
+ },
+ "10.3.2": {
+  "section": "Terms of Use",
+  "title": "Account security",
+  "text": [
+   "Where an account exists, keep credentials, devices and authentication codes secure. Do not share passwords, PINs or one-time passwords. Review confirmations and report suspected unauthorised activity promptly through [support/security contact]."
+  ]
+ },
+ "10.3.3": {
+  "section": "Terms of Use",
+  "title": "Prohibited conduct",
+  "text": [
+   "Do not impersonate others, submit false information, commit fraud, gain unauthorised access, interfere with platform operations, introduce malicious content, exploit vulnerabilities, manipulate prices, holdings or records, or use automated access that breaches law or materially disrupts services."
+  ]
+ },
+ "10.3.4": {
+  "section": "Terms of Use",
+  "title": "Intellectual property",
+  "text": [
+   "Website content, branding, graphics, software and technology belong to PGX Tech or its licensors unless otherwise stated. Copying, reverse engineering, commercial exploitation or redistribution requires prior permission except as permitted by law. Partner marks remain the property of their owners. This does not restrict lawful access to your own records or personal data rights. Reproduction and modification are also subject to prior permission except as permitted by law."
+  ]
+ },
+ "10.3.5": {
+  "section": "Terms of Use",
+  "title": "External links and communications",
+  "text": [
+   "External websites may have independent terms and privacy notices. Do not transmit confidential financial details or credentials through general enquiry channels. Publicly available materials may change and do not constitute a binding product offer."
+  ]
+ },
+ "10.3.6": {
+  "section": "Terms of Use",
+  "title": "Enforcement and access",
+  "text": [
+   "PGX Tech may proportionately restrict or suspend access for security, legal requirements, verified misuse or material breach, giving notice where practicable and lawful. Suspension or closure does not forfeit legitimate holdings, funds or accrued rights. Contact [support email] for assistance."
+  ]
+ },
+ "10.3.7": {
+  "section": "Terms of Use",
+  "title": "Applicable law",
+  "text": [
+   "These Terms of Use are governed by Malaysian law, subject to mandatory legal rights. Read them alongside the Terms and Conditions, Privacy Policy and relevant service-specific terms."
+  ]
+ },
+ "10.4.1": {
+  "section": "Service Level Agreement (SLA)",
+  "title": "Service scope",
+  "text": [
+   "This SLA describes operational service targets for designated production platforms and systems under PGX Tech’s control, including reserve, vault and transaction systems and technical support. Effective date: [date]. The corporate information website is not an account or transaction service. Separate enterprise SLAs and product-specific obligations remain applicable; this SLA does not replace physical custody, delivery or redemption commitments."
+  ]
+ },
+ "10.4.2": {
+  "section": "Service Level Agreement (SLA)",
+  "title": "Availability",
+  "text": [
+   "Monthly production availability target: 99.5%. Availability = eligible available minutes ÷ eligible scheduled operating minutes × 100. Announced maintenance and demonstrably independent disruptions outside PGX Tech’s reasonable control may be excluded to the extent PGX Tech did not cause or contribute to them. Material impairment of core functions counts as downtime for affected services. Product trading hours and quote availability may differ."
+  ]
+ },
+ "10.4.3": {
+  "section": "Service Level Agreement (SLA)",
+  "title": "Support hours",
+  "text": [
+   "Standard support: Monday to Friday, 9.00 a.m.–6.00 p.m. Malaysian time, excluding applicable public holidays. Critical incident monitoring and out-of-hours response are subject to the approved service coverage. Report issues at [support channel] with an incident reference where available."
+  ]
+ },
+ "10.4.4": {
+  "section": "Service Level Agreement (SLA)",
+  "title": "P1 – Critical",
+  "text": [
+   "Examples: widespread system outage, suspected serious security incident or widespread transaction integrity failure. Target: acknowledge within 1 hour during approved critical coverage; restore service or provide workaround within 4 hours where practicable; provide continuing updates."
+  ]
+ },
+ "10.4.5": {
+  "section": "Service Level Agreement (SLA)",
+  "title": "P2 – High",
+  "text": [
+   "Examples: material impairment of a core feature or significant transaction exception. Target: acknowledge within 4 support hours; provide workaround or next action within 1 business day."
+  ]
+ },
+ "10.4.6": {
+  "section": "Service Level Agreement (SLA)",
+  "title": "P3 – Normal",
+  "text": [
+   "Examples: individual account issue or non-critical fault. Target: acknowledge within 1 business day; resolve or provide status within 3 business days."
+  ]
+ },
+ "10.4.7": {
+  "section": "Service Level Agreement (SLA)",
+  "title": "P4 – General",
+  "text": [
+   "Examples: general enquiries or routine requests. Target: acknowledge within 2 business days; respond or provide status within 5 business days."
+  ]
+ },
+ "10.4.8": {
+  "section": "Service Level Agreement (SLA)",
+  "title": "Maintenance and recovery",
+  "text": [
+   "Planned maintenance is normally notified at least 48 hours in advance where practicable. Emergency maintenance may be necessary to protect systems and users. PGX Tech maintains proportionate monitoring, backup and recovery arrangements. Affected transaction and asset records are reconciled before affected trading operations resume."
+  ]
+ },
+ "10.4.9": {
+  "section": "Service Level Agreement (SLA)",
+  "title": "Escalation and limitations",
+  "text": [
+   "Targets commence on detection or receipt of a sufficiently identifiable report, whichever occurs first, within applicable coverage. Resolution may depend on verification or third-party action. We coordinate incidents with relevant providers and remain responsible for our own control failures. Contact [escalation channel] for unresolved cases. Service credits apply only if separately agreed; missing a target does not restrict lawful remedies."
+  ]
+ },
+ "10.5.1": {
+  "section": "Refund & Cancellation Policy",
+  "title": "Scope and responsibilities",
+  "text": [
+   "The public corporate website does not accept orders or payments. This policy applies only to transactions on designated platforms. Effective date: [date]. The identified seller is responsible for seller-related refunds and statutory remedies; PGX Tech facilitates authorised processing and rectifies errors attributable to its own operations."
+  ]
+ },
+ "10.5.2": {
+  "section": "Refund & Cancellation Policy",
+  "title": "Pending, failed or duplicate transactions",
+  "text": [
+   "Where a transaction has not been validly completed, you may request cancellation through the relevant support channel. If payment was received but completion could not be verified, the case will be investigated and resolved through lawful cancellation, reversal, refund or authorised re-execution as appropriate. Duplicate or erroneous collections will be rectified after verification."
+  ]
+ },
+ "10.5.3": {
+  "section": "Refund & Cancellation Policy",
+  "title": "Completed precious metals sales",
+  "text": [
+   "Because precious metals prices fluctuate and gold transactions may be subject to Bai’ al-Sarf requirements, ordinary change-of-mind cancellation is generally not available after valid completion, subject to the applicable product terms and law. This does not restrict remedies for invalid transactions, non-conforming products, unauthorised charges or other statutory rights. Any buy-back is a separate transaction at the applicable price, not a refund of the original purchase."
+  ]
+ },
+ "10.5.4": {
+  "section": "Refund & Cancellation Policy",
+  "title": "Product, custody or delivery discrepancy",
+  "text": [
+   "Report incorrect specifications, defects, missing deliveries, allocation or title discrepancies or other non-conformity. The responsible party will investigate and provide any remedy required by law or contract, including correction, replacement, re-delivery or refund where appropriate. A delay in reporting does not automatically extinguish statutory remedies."
+  ]
+ },
+ "10.5.5": {
+  "section": "Refund & Cancellation Policy",
+  "title": "Request and verification",
+  "text": [
+   "Contact [support email/form] with the order or transaction reference, relevant contact information, reason and supporting evidence. Do not send passwords, OTPs or full payment card details. A case reference will be issued. The responsible party will verify the request and communicate the outcome."
+  ]
+ },
+ "10.5.6": {
+  "section": "Refund & Cancellation Policy",
+  "title": "Refund method and timing",
+  "text": [
+   "Approved refunds will normally be returned to the original payment method, or another securely verified and lawful method if necessary. Proposed targets: acknowledge within 2 business days; determine straightforward cases within 5 business days; initiate approved refunds within 5 business days of approval or sooner if legally required. Provider posting times may vary. Complex cases will receive progress updates. Charges must be disclosed and lawful; prohibited deductions will not be made."
+  ]
+ },
+ "10.5.7": {
+  "section": "Refund & Cancellation Policy",
+  "title": "Disputes and unauthorised charges",
+  "text": [
+   "Report suspected unauthorised transactions promptly to [support/security contact] and, where appropriate, your payment provider. PGX Tech will preserve relevant records and cooperate with the responsible seller or provider. This procedure does not prejudice lawful chargeback, consumer or other remedies."
+  ]
+ },
+ "10.6.1": {
+  "section": "Account Deletion Policy",
+  "title": "Scope and request rights",
+  "text": [
+   "The corporate website does not create customer accounts. Users of [designated app/platform name] may request permanent deletion of their account and associated personal data, subject to lawful retention and protection of outstanding entitlements. Effective date: [date]. Deletion is distinct from temporary account suspension."
+  ]
+ },
+ "10.6.2": {
+  "section": "Account Deletion Policy",
+  "title": "How to request deletion",
+  "text": [
+   "Use [actual in-app deletion navigation] or visit the designated account deletion route at [approved live URL]. Submit your registered email or mobile number, platform name and any reasonably required account reference through a secure channel. Provide no passwords or OTPs through general enquiry forms. Users without app access may contact [privacy/support email] to initiate a request. We will verify identity proportionately and issue a reference."
+  ]
+ },
+ "10.6.3": {
+  "section": "Account Deletion Policy",
+  "title": "Outstanding assets and obligations",
+  "text": [
+   "Account deletion does not cancel, surrender, transfer or forfeit legitimate precious metals holdings, money, deliveries, redemption rights or claims. Where matters remain outstanding, we will explain the relevant steps and coordinate lawful settlement or alternative access with the responsible party. We will delete unnecessary data where possible; customers need not sell their assets solely to close an account where lawful alternative arrangements exist."
+  ]
+ },
+ "10.6.4": {
+  "section": "Account Deletion Policy",
+  "title": "Information removed",
+  "text": [
+   "Following verification and resolution of applicable prerequisites, we will terminate account access, remove active credentials and delete or irreversibly anonymise personal data no longer required. Relevant processors will be instructed as applicable and unnecessary sign-in tokens revoked. Optional marketing will cease unless a separate lawful preference applies."
+  ]
+ },
+ "10.6.5": {
+  "section": "Account Deletion Policy",
+  "title": "Records retained",
+  "text": [
+   "Information may be retained only where necessary for legal and regulatory duties, accounting, transaction integrity, ownership and custody records, fraud prevention, security, disputes or legal claims. Retained information is restricted and protected; we will explain the purpose and retention period or criteria where lawful. Backup copies expire according to applicable documented cycles. Partner-controlled records are handled with the relevant controller."
+  ]
+ },
+ "10.6.6": {
+  "section": "Account Deletion Policy",
+  "title": "Processing and confirmation",
+  "text": [
+   "Proposed targets: acknowledge within 2 business days and complete routine verified account deletions within 30 calendar days, subject to lawful preservation, required verification and protection of outstanding assets or claims. If further time is required, we will explain the outstanding steps and expected timeframe where lawful. We will confirm completion and explain necessary retention. No fee is proposed for deletion requests."
+  ]
+ },
+ "10.6.7": {
+  "section": "Account Deletion Policy",
+  "title": "Contact",
+  "text": [
+   "For deletion requests or status enquiries, contact [privacy/support email]. Use the designated secure request process and provide your case reference where available."
+  ]
+ }
+}
