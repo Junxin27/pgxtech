@@ -26,8 +26,6 @@ npm run check:live   same, but fails while a blank is open or the live domain is
 
 ## Before going live
 
-- [ ] Replace the text logo with the real PGX Tech logo (header in `build.mjs`, and `src/images/favicon.svg`)
-- [ ] Client to agree to the two added tabs
 - [ ] Set `liveDomain` in `config.json`
 - [ ] Set the host to show `404.html` for missing pages, and turn on HTTPS
 - [ ] Send a test email to admin@pgx.com.my
