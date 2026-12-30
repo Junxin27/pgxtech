@@ -1,7 +1,12 @@
 // Closes the phone menu after a choice, underlines the tab for the section on screen,
 // and brightens the vision statement word by word as it scrolls into view.
 const menu = document.querySelector('.menu');
-document.addEventListener('click', e => { if (!e.target.closest('.menu summary')) menu.open = false; });
+document.addEventListener('click', e => {
+  if (!e.target.closest('.menu summary')) menu.open = false;
+  // browsers can ignore a second tab clicked while the page is still scrolling to the first, so ask again
+  const link = e.target.closest('a[href*="#"]');
+  if (link && link.pathname === location.pathname) setTimeout(() => document.getElementById(link.hash.slice(1))?.scrollIntoView());
+});
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
 });

@@ -22,6 +22,7 @@ Do not edit `public` directly, because every build replaces it.
 npm run build        rebuild the site
 npm run check        rebuild, then compare all wording and links with the document
 npm run check:live   same, but fails while a blank is open or the live domain is not set
+npm run preview      check, then refresh the copy shown at https://junxin27.github.io/pgxtech/ (push to publish)
 ```
 
 ## Before going live
