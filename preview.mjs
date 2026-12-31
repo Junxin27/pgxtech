@@ -2,7 +2,7 @@
 // GitHub serves the site from a sub-address, so every "/..." link gets that address in front. Nothing else on the page changes.
 // The pages also ask search engines not to list this temporary copy. Not needed once the real domain is live.
 
-import { readFileSync, writeFileSync, readdirSync, rmSync, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync, cpSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -10,7 +10,8 @@ const root = dirname(fileURLToPath(import.meta.url));
 const base = '/pgxtech/preview';
 const out = join(root, 'preview');
 
-rmSync(out, { recursive: true, force: true });
+mkdirSync(out, { recursive: true });
+for (const name of readdirSync(out)) rmSync(join(out, name), { recursive: true, force: true });
 cpSync(join(root, 'public'), out, { recursive: true });
 
 for (const name of readdirSync(out, { recursive: true })) {
@@ -19,7 +20,7 @@ for (const name of readdirSync(out, { recursive: true })) {
     const html = readFileSync(file, 'utf8')
       .replace(/\b(href|src|srcset)="(\/[^"]*)"/g, (_, attribute, link) => {
         const [path, anchor] = link.split('#');
-        const folder = /\.\w+$|\/$/.test(path) ? path : `${path}/`;
+        const folder = /\.\w+(\?v=\w+)?$|\/$/.test(path) ? path : `${path}/`;
         return `${attribute}="${base}${folder}${anchor ? `#${anchor}` : ''}"`;
       })
       .replace('<title>', '<meta name="robots" content="noindex">\n<title>');

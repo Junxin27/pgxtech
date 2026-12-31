@@ -1,6 +1,7 @@
 // Builds the static site into ./public from the client document and config.json.
 // All page copy comes from content/document-v2.json (extracted from the V2.0 Word file).
-import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync, cpSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -201,14 +202,21 @@ ${clauses}
 
 /* ---------- write ---------- */
 
-rmSync(out, { recursive: true, force: true });
+// Adds a short code made from the file's content to its address (/styles.css?v=1a2b3c4d). A changed file
+// gets a new address, so browsers never show a saved older copy.
+const version = file => createHash('md5').update(readFileSync(file, 'latin1').replace(/\r\n/g, '\n')).digest('hex').slice(0, 8);
+const fresh = html => html.replace(/\b(href|src|srcset)="(\/(?:styles\.css|site\.js|images\/[^"]+))"/g,
+  (_, attribute, file) => `${attribute}="${file}?v=${version(join(root, 'src', file))}"`);
+
+// The folder itself stays: Windows won't delete it while a local web server is using it.
 mkdirSync(out, { recursive: true });
+for (const name of readdirSync(out)) rmSync(join(out, name), { recursive: true, force: true });
 for (const f of ['styles.css', 'site.js', 'images', 'fonts']) cpSync(join(root, 'src', f), join(out, f), { recursive: true });
 for (const [path, html] of Object.entries(pages)) {
   mkdirSync(join(out, path), { recursive: true });
-  writeFileSync(join(out, path, 'index.html'), html);
+  writeFileSync(join(out, path, 'index.html'), fresh(html));
 }
-writeFileSync(join(out, '404.html'), page('/404', 'Page not found', 'Page not found', pageHead('Page not found', '<p class="say"><a href="/">Home</a></p>')));
+writeFileSync(join(out, '404.html'), fresh(page('/404', 'Page not found', 'Page not found', pageHead('Page not found', '<p class="say"><a href="/">Home</a></p>'))));
 writeFileSync(join(out, 'robots.txt'), 'User-agent: *\nAllow: /\n');
 
 const open = Object.entries(pages).flatMap(([path, h]) => [...h.matchAll(/<mark>([^<]+)<\/mark>/g)].map(m => `  ${path}  ${m[1]}`));

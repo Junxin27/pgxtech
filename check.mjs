@@ -3,6 +3,7 @@
 //  2. every piece of text on the pages comes from the document or from the short list of button labels.
 // Also checks links, contact buttons and that nothing opens in a new tab or loads from another site.
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -82,7 +83,10 @@ for (const [p, h] of Object.entries(html)) {
     if (href.startsWith('mailto:')) { if (!href.startsWith(`mailto:${cfg.email}`)) problems.push(`Wrong email on ${p}: ${href}`); continue; }
     if (href.startsWith('#')) { if (!h.includes(`id="${href.slice(1)}"`)) problems.push(`Broken anchor on ${p}: ${href}`); continue; }
     if (href.startsWith('/#')) { if (!html['/'].includes(`id="${href.slice(2)}"`)) problems.push(`Tab on ${p} has no section: ${href}`); continue; }
-    if (!existsSync(join(pub, href))) problems.push(`Broken link on ${p}: ${href}`);
+    const [file, code] = href.split('?v=');
+    if (!existsSync(join(pub, file))) { problems.push(`Broken link on ${p}: ${href}`); continue; }
+    // styles, script and pictures carry a code made from their content, so browsers never show a saved older copy
+    if (/^\/(?:styles\.css|site\.js|images\/)/.test(file) && code !== createHash('md5').update(readFileSync(join(pub, file), 'latin1').replace(/\r\n/g, '\n')).digest('hex').slice(0, 8)) problems.push(`Missing or old version code on ${p}: ${href}`);
   }
   for (const [, href] of h.matchAll(/<a [^>]*href="([^"]+)"[^>]*>Contact Us<\/a>/g)) if (href !== `mailto:${cfg.email}`) problems.push(`Contact button goes to ${href} on ${p}`);
   if ((h.match(/<h1/g) || []).length !== 1) problems.push(`Needs exactly one main heading: ${p}`);
