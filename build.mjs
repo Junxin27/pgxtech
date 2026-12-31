@@ -79,7 +79,7 @@ const page = (path, name, description, main) => {
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="/#home">PGX Tech</a>
+  <a class="brand" href="/#home"><img src="/images/logo.svg" alt="" width="39" height="44">PGX Tech</a>
   <nav aria-label="Main"><ul>${tabs}</ul></nav>
   <details class="menu"><summary>Menu</summary><nav aria-label="Main menu"><ul>${tabs}</ul></nav></details>
 </header>
@@ -127,14 +127,14 @@ const item = id => `<li><h3>${title(id)}</h3>${p(id)}</li>`;
 const list = (look, items) => `<ul class="${look}">
 ${items.join('\n')}
 </ul>`;
-// Pictures for 4.1 to 4.9. All but 4.3 and 4.5 (Pahang Gold) come from Unsplash's free collection.
+// Pictures for 4.1 to 4.9. 4.3, 4.5 and 4.6 were supplied by the client; the others come from Unsplash's free collection.
 const shots = {
   '4.1': ['platform.webp', 'Program code on a laptop screen'],
   '4.2': ['metals.webp', 'Rows of fine gold bars'],
   '4.3': ['reserve.webp', 'A 100 gram gold bar resting on dark rock'],
   '4.4': ['vault.webp', 'Rows of locked, numbered brass deposit boxes'],
   '4.5': ['trading.webp', 'A gold coin held in white gloves during inspection'],
-  '4.6': ['payment.webp', 'A phone held over a card reader to pay'],
+  '4.6': ['payment.webp', 'A hand holding a phone with the logo on its screen'],
   '4.7': ['traceability.webp', 'A small box being read by a barcode scanner'],
   '4.8': ['shariah.webp', 'Geometric tile pattern on the inside of a dome'],
   '4.9': ['operations.webp', 'Server racks with network cables'],

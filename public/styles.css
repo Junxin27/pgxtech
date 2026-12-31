@@ -31,11 +31,12 @@ h3{font-stretch:108%;font-weight:600;font-size:21px;line-height:1.25;letter-spac
 
 /* header, stays in view so the tabs are always at hand */
 .top{position:sticky;top:0;z-index:5;min-height:var(--head);background:#fff;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px max(var(--side),calc((100% - 1240px)/2))}
-.brand{font-stretch:120%;font-weight:700;font-size:23px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:12px;font-stretch:120%;font-weight:700;font-size:23px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
 .top ul{display:flex;gap:clamp(16px,1.9vw,28px);font-size:15.5px;font-weight:500;white-space:nowrap}
 .top li a{display:block;padding:10px 0;text-decoration:none;border-bottom:2px solid transparent}
 .top li a:hover,.top li a[aria-current]{border-color:var(--slate)}
 .menu{display:none}
+.brand img{flex:none}
 
 /* actions */
 .acts{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;margin-top:26px}
@@ -124,13 +125,16 @@ footer .btn{margin-top:22px}
 .clauses h2::before{content:counter(c) ". "}
 mark{background:#ffe45c;color:#15242c;padding:1px 4px}
 
-@media(max-width:1100px){
+/* the seven tabs need this much room next to the logo */
+@media(max-width:1180px){
   .top>nav{display:none}
   .menu{display:block;position:relative}
   .menu summary{list-style:none;display:flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:3px;font-weight:600;font-size:16px;cursor:pointer}
   .menu summary::-webkit-details-marker{display:none}
   .menu ul{position:absolute;right:0;top:52px;z-index:5;display:block;width:270px;padding:8px 20px;background:#fff;border:1.5px solid var(--ink);border-radius:3px;font-size:16px}
   .menu li a{padding:11px 0}
+}
+@media(max-width:1100px){
   .tiles{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}
   .fine div{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
